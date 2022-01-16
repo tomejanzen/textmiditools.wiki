@@ -8,7 +8,7 @@ Later in 1999 I wrote textmidi, and in 2003, miditext.
 1. textmidi, written about 1990 for linux and improved in 2003 and more recently, converts textmidi language into standard MIDI file format.
 2. miditext, written about 2003 for linux which converts standard MIDI files into textmidi.
 
-In 2020, I wrote the python scripts for textmidiformedit, to make it easier to develop form files for textmidicgm.
+In 2021, I wrote the python scripts for textmidiformedit, to make it easier to develop form files for textmidicgm.
 
 ADDITIONAL HISTORY
 The idea of modulating musical parameters such as pitch range, rhythm duration, loudness etc. with sinusoidal curves may have been proffered in the late 1960's before I could play piano, but I conceived it in 1976 after learning about Iannis Xenakis' use of a Gaussian density distribution to guide his work Akrata (if memory serves).  I drew a plot for a new piano piece, and in the spring of 1977 redrew it and wrote the serial and dissonant piano work "Animations" based on it as part of course work in a course called "Composition in Large Forms" in college.  Later in 1982 I wrote a more anodyne piano work in a pentatonic scale also using sinusoidal curves called "Lucy's Dance".   These were manually composed.  Also in 1979 I wrote a music program for the Radio Shack TRS-80 that could play the notes specified or make white-random pitches and durations, but with no particular guidance.
