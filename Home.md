@@ -61,29 +61,40 @@ DOCUMENTATION
 The info files for the four programs are in the source code area here as PDFs; you are welcome to download them.
 
 A bibliography for the programs is inserted below (and is from the pdf documentation for TextMIDITools) without the more general references:
+
 • The Complete MIDI 1.0 Detailed Specification. Document version 96.1. Second edition.
 1995. Los Angeles. The MIDI Manufacturers Assocation.
+
 • “AlgoRhythms: Real-Time Algorithmic Composition for a Microcomputer.” (1992)
 Thomas E. Janzen. Readings in Computer-Generated Music. Denis Baggi, ed. p. 199.
 11pp. IEEE Computer Society Press. Los Alamitos, CA.
+
 • AlgoRhythms Version 1.0. 1990. Thomas E. Janzen. Fish disk 356. Fred Fish.
 Mentioned in Amazing Computing/Amiga Sep. 1990 p. 95.
+
 • AlgoRhythms Version 2.0. 1992. Thomas E. Janzen. Fish disk 606. Fred Fish.
+
 • AlgoRhythms Version 3.1 1996. Thomas E. Janzen. AMINET 12. (DVD).
 Schatztruhe.  Stefan Ossowskis Schatztruhe.  Gesellschaft fur Software mbH.
 eronikastr. 33 D-45131 Essen Germany. GTI GmbH. Zimmersmuhlenweg 73 D-61440
 Oberursel Germany.
+
 • SMUS.H; Definitions for Simple MUSical score. Jerry Morrison, Steve Hayes. 1986.
 Amiga header file for C and C++. Commodore.
+
 • The March Meeting. Bits and Bytes. April 1991. WCAUG: Worcester County Amiga
 Users group. A review of Thomas Janzen’s presentation of AlgoRhythms for the Amiga
 Computer.
+
 • Be Bach in a Moment. Music Making for the Non-Musician. Michael Hanish. AMIGA
 World. April, 1992. IDG Communications.
+
 • SMUSMIDI 1.0. Thomas E. Janzen. Fish disk 537. Fred Fish.
+
 • SMUSMidi 1.0 1996. Thomas E. Janzen. AMINET 12. (DVD). Schatztruhe. Stefan
 Ossowskis Schatztruhe. Gesellschaft fur Software mbH. Veronikastr. 33 D-45131 Essen
 Germany. GTI GmbH. Zimmersmuhlenweg 73 D-61440 Oberursel Germany.
+
 • “SMUS IFF Simple Musical Score.” Hyperion Entertainment and contributors. (
 https://wiki.amigaos.net/wiki/SMUS_IFF_Simple_Musical_Score)
 
