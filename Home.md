@@ -11,7 +11,8 @@ Later in 1999 I wrote textmidi, and in 2003, miditext.
 In 2021, I wrote the python scripts for textmidiformedit, to make it easier to develop form files for textmidicgm.
 
 ADDITIONAL HISTORY
-The idea of modulating musical parameters such as pitch range, rhythm duration, loudness etc. with sinusoidal curves may have been proffered in the late 1960's before I could play piano, but I conceived it in 1976 after learning about Iannis Xenakis' use of a Gaussian density distribution to guide his work Akrata (if memory serves).  I drew a plot for a new piano piece, and in the spring of 1977 redrew it and wrote the serial and dissonant piano work "Animations" based on it as part of course work in a course called "Composition in Large Forms" in college.  Later in 1982 I wrote a more anodyne piano work in a pentatonic scale also using sinusoidal curves called "Lucy's Dance".   These were manually composed.  Also in 1979 I wrote a music program for the Radio Shack TRS-80 that could play the notes specified or make white-random pitches and durations, but with no particular guidance.
+The idea of modulating musical parameters such as pitch range, rhythm duration, loudness etc. with sinusoidal curves may have been proffered by others in the late 1960's, but I conceived it in 1976 after learning about Iannis Xenakis' use of a Gaussian density distribution to guide his work Akrata (if memory serves).  In 1976 I watched Leonard Bernsteins' "The Unanswered Question" on television: A quote in the first lecture is "How many of you can listen to forty minutes of a Hindu raga with intelligent comprehension,..." (page 10 in the tenth printing of the book); my reaction was to ask similar questions about a concert audience fully comprehending a Bach fugue or Arnold Schoenberg's fourth string quartet just from hearing them.  (I later decided that concert audiences comprise a variety of people, including many with some professional musical preparation.)  My answer to those questions was, maybe all those literate contrapuntal techniques don't really affect the effect of the music overall.  The radical reduction is, the specific notes and rhythms don't matter, the general character of music matters; this is the position taken by textmidicgm. 
+In 1976 I drew a plot for a new piano piece, and in the spring of 1977 redrew it and wrote the serial and dissonant piano work "Animations" based on it as part of course work in a course called "Composition in Large Forms" in college.  "Animations" used a (compromised) serial technique precisely because I did not put importance on the particular notes and motifs.  Later in 1982 I wrote a more anodyne piano work in a pentatonic scale also using sinusoidal curves called "Lucy's Dance".   "Animations" and "Lucy's Dance" were manually composed.  Also in 1979 I wrote a music program for the Radio Shack TRS-80 that could play the notes specified or make white-random pitches and durations, but with no particular guidance.
 
 I acquired a Commodore Amiga in March 1988, and after entering all of my conventionally-notated compositions in Deluxe Music Construction Set, I began to develop "AlgoRhythms", which is described in the paper listed below.  AlgoRhythms was a real-time interactive program for
 random music-making, using sinusoidal curves (on pitch, duration, loudness, and complement) to slowly change the character of the music.
@@ -46,16 +47,16 @@ The technique of textmidicgm is based on the following ideas:
 1. We overestimate the importance and effectiveness of a composer consciously selecting "the next note";
 2. Random music-making has not been sufficiently investigated since LeJaren Hiller patented Markov Chains for melodies in 1948 (or since Mozart's musical game);
 3. I like the output of textmidicgm; I enjoy the resulting music, at least some of it;
-4. Although I have tried and failed to get textmidicgm or its predecessor to make something like a Bach cantata, I have tried and succeeded in producing a credible piano concerto movement that was at least diverting for its duration;  textmidicgm is not a stylistic imitator.
+4. Although I have tried and failed to get textmidicgm or its predecessor to make something like a Bach cantata, I have tried and succeeded in producing a credible piano concerto movement that was at least diverting for its duration;  textmidicgm is not a stylistic imitator - it is its own medium.
 5. Using sinusoids to gradually change the character of the music with asynchronous curves that recombine values in different ways during a work of music, makes music that is at least as diverting and interesting as some carefully composed music.
 
-Incidentally, the reason I became interested in using sinusoids to control musical character was that this was the way I was listening to music, and in addition found the expositions of "sonata form" in textbooks essentially deceptively meaningless, that is, sonata form is easy to explain but there are no pieces that use it in the way described (taking the rigid view).  At the very least, textbook sonata form is not a useful prescription for what music to write in 1976 when I was thinking it over.
+I became interested in using sinusoids to control musical character partly due to Xenakis' Akrata, but also because I had found the expositions of "sonata form" in music theory textbooks essentially deceptively meaningless, that is, sonata form is easy to explain but there are no pieces that use it in the way described (taking the rigid view).  At the very least, textbook sonata form is not a useful prescription for what music to write in 1976 when I was thinking it over.
 
 SMUSMIDI
-In 1993, I became concerned that I had saved all of my own compositions from Deluxe Music Construction Set in a proprietary format, so I made sure to save them also as SMUS files, an open format, and then wrote smusmidi to convert them to MIDI file format.
+In 1993, I became concerned that I had saved all of my own compositions from Deluxe Music Construction Set in a proprietary format, so I made sure to save them also as SMUS files, an open format, and then wrote smusmidi to convert them to MIDI file format.  However, Deluxe Music Construction Set for the Amiga was an impressive program for productivity; by alternating mouse moves and hot keys I could enter my old scores very, very quickly.
  
 textmidi was used to type in the Quintet for piano and strings by Robert Schumann; the resulting MIDI file was submitted (with breath-control removed as requested) to the Classical MIDI Archive (now just the Classical Archive).
-The original smusmidi was ported from AmigaDOS to linux in about 2003 to aid an academic project with their old SMUS files, which they intended to perform once they could convert the files into MIDI and use a scoring program to generate parts for performance.
+The original smusmidi was ported from AmigaDOS to linux in about 2003 to aid an academic project with their old SMUS files, which they intended to perform once they could convert the files into MIDI and use a scoring program to generate parts for performance.  The new program smustextmidi is a heavy rewrite.
 
 DOCUMENTATION
 The info files for the four programs are in the source code area here as PDFs; you are welcome to download them.
@@ -63,7 +64,7 @@ The info files for the four programs are in the source code area here as PDFs; y
 A bibliography for the programs is inserted below (and is from the pdf documentation for TextMIDITools) without the more general references:
 
 • The Complete MIDI 1.0 Detailed Specification. Document version 96.1. Second edition.
-1995. Los Angeles. The MIDI Manufacturers Assocation.
+1995. Los Angeles. The MIDI Manufacturers Association.
 
 • “AlgoRhythms: Real-Time Algorithmic Composition for a Microcomputer.” (1992)
 Thomas E. Janzen. Readings in Computer-Generated Music. Denis Baggi, ed. p. 199.
