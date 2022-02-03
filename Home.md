@@ -27,6 +27,11 @@ Notes:
 flow; this kind of rhythm interested me in the 1970's.
 3. Texture (or complement, i.e., the number of instruments playing) rises and falls with a sinusoid.
 
+The result is meant to produce music with:
+1. no meter
+2. no harmony
+3. no motifs or melody
+
 NOTE: The reference to a sinusoid (which ordinarily varies from -1 to 1) is to a shifted and scaled sinusoid that varies from 0 to 1.
 
 There are a few convenience features that were easily applied to this model of music-making, and can profoundly change the results:
@@ -40,6 +45,9 @@ the grouping of pulses by heirarchical accenting.  The music sounds more dance-l
 7. Walking: voices may walk randomly up and down the scale, rather than jump around with evenly-distributed numbers;
 8. textmidicgm permits specifying a voice as a follower of another voice, by an interval that is selected to be either a scaler interval (in the scale provided) or chromatic (always a fixed interval even if outside the scale notes result).  The following feature was written to be very robust.  If all the voices follow one another, no music will be written.  Some voice has to lead to get note events composed for it and its followers.
 Following voices need not be higher-numbered voices than leaders.
+9.  Track Scrambling:  The priorities of the "tuples" of voice+track and be scrambled for the purposes of the texture curve selecting the top priority voices to "play".  This does not alter the voice following assignments.  The texture curve (or complement, that is, what part of
+an ensemble is playing) selects the top priority track/voices to play at any given time.  If the texture curve is very narrow or thin,
+only one voice plays.  Scrambling the track/voices' priority can change what tracks will be selected by the texture curve.  The basic example use case is that if the trackscramblingperiod is equal to the texture period, then each time the texture curve is thin, then a different instrument will play the solo.  The algorithms for track scrambling are largely based on C++ library algorithms on containers: for example, reverse, random_shuffle, rotate (left or right), but also pair swap and so on.  These are options for textmidicgm, so see those info files.
 
 PHILOSOPHY
 
