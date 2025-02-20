@@ -35,9 +35,9 @@ When I have time I will look into some of the differences.
 As of late 2024, the tests performed prior to a release being uploaded are as follows:
 1. A script called roundtriptests.bash is run.
 This script performs round-trip tests on 5106 MIDI files:
-  Use miditext to conver the file to textmidi text language
-  re-convert the textmidi file to a MIDI file and compare to the original.
-  re-convert the second MIDI file to textmidi and compare the two textmidi files.
+  a. Use miditext to conver the file to textmidi text language.
+  b. re-convert the textmidi file to a MIDI file and compare to the original.
+  c. re-convert the second MIDI file to textmidi and compare the two textmidi files.
 These tests only pass if the comparison are EXACT.  
   In addition, lazy-mode conversion with miditext is performed on 49 files to compare exact.
   Lastly, midi text is used to generate simple continued fraction rhythms, and those pairs of
